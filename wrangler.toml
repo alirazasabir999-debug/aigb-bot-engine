@@ -1,0 +1,12 @@
+name = "aigb-bot-engine"
+main = "src/index.js"
+compatibility_date = "2024-05-07"
+
+# بوٹس کو ہر 30 منٹ بعد جگانے کے لیے
+[triggers]
+crons = ["*/30 * * * *"]
+
+[[d1_databases]]
+binding = "DB" # اس کا نام وہی رکھیں جو پرانے ورکر میں ہے
+database_name = "YOUR_DATABASE_NAME"
+database_id = "YOUR_D1_DATABASE_ID"
